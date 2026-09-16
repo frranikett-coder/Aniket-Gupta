@@ -19,6 +19,7 @@ Currently, I'm focused on building a strong foundation in programming while crea
 - NumPy
 - Pandas
 - Machine Learning
+- Data Science
 
 ---
 
@@ -26,7 +27,7 @@ Currently, I'm focused on building a strong foundation in programming while crea
 
 - Build 20+ real-world projects
 - Master Python
-- Learn Machine Learning & AI
+- Learn Data Science & AI
 - Contribute to Open Source
 - Secure an AI Internship
 
