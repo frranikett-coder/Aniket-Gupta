@@ -2,7 +2,7 @@
 
 ## 🎓 About Me
 
-I'm a First-Year B.Tech Computer Science (Artificial Intelligence & Machine Learning) student at Naxtwave Institute of Advance Technology (NIAT) in collaboration with Sanjay Ghodawat University.
+I'm a First-Year B.Tech Computer Science (Artificial Intelligence & Data Science) student at Naxtwave Institute of Advance Technology (NIAT) in collaboration with Sanjay Ghodawat University.
 
 I'm passionate about Artificial Intelligence, Machine Learning, Software Development, and solving real-world problems through technology.
 
