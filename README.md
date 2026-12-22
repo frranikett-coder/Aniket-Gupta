@@ -13,8 +13,11 @@ Currently, I'm focused on building a strong foundation in programming while crea
 ## 🚀 Currently Learning
 
 - Python
+- React.JS
+- C++
 - Data Structures & Algorithms
 - Git & GitHub
+- Mongo
 - SQL
 - NumPy
 - Pandas
@@ -23,10 +26,10 @@ Currently, I'm focused on building a strong foundation in programming while crea
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 2027 Goals
 
 - Build 20+ real-world projects
-- Master Python
+- Master Python, Node.JS, DSA, C++, DataBase(Mongo,Sql)
 - Learn Data Science & AI
 - Contribute to Open Source
 - Secure an AI Internship
@@ -57,7 +60,7 @@ Currently, I'm focused on building a strong foundation in programming while crea
 
 ## 📫 Connect with Me
 
-- LinkedIn: www.linkedin.com/in/aniket-gupta-ai
+- LinkedIn: www.linkedin.com/in/frr-anikett
 - Email: frr.anikett@gmail.com
 
 ---
